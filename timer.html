@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer App</title>
+    <link rel="stylesheet" href="timer.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Timer</h1>
+        <div class="timer-display" id="display">00:00:00</div>
+        <div class="controls">
+            <button id="startBtn">Start</button>
+            <button id="pauseBtn">Pause</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+        <div class="input-section">
+            <input type="number" id="minutes" placeholder="Minutes" min="0" max="999">
+            <input type="number" id="seconds" placeholder="Seconds" min="0" max="59">
+            <button id="setBtn">Set Time</button>
+        </div>
+    </div>
+        <a href="index.html" class="back-btn">← Back to Home</a>
+    <div class="settings-icon" id="settingsIcon">⚙️</div>
+    <div class="settings-menu" id="settingsMenu">
+        <h3>Display Format</h3>
+        <button data-format="hours" class="format-btn">Hours</button>
+        <button data-format="minutes" class="format-btn">Minutes</button>
+        <button data-format="seconds" class="format-btn">Seconds</button>
+        <button data-format="milliseconds" class="format-btn">Milliseconds</button>
+    </div>
+    <script src="timer.js"></script>
+</body>
+</html>

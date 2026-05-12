@@ -3,32 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Timer App</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Time Tools</title>
+    <link rel="stylesheet" href="welcome.css">
 </head>
 <body>
-    <div class="container">
-        <h1>Timer</h1>
-        <div class="timer-display" id="display">00:00:00</div>
-        <div class="controls">
-            <button id="startBtn">Start</button>
-            <button id="pauseBtn">Pause</button>
-            <button id="resetBtn">Reset</button>
-        </div>
-        <div class="input-section">
-            <input type="number" id="minutes" placeholder="Minutes" min="0" max="999">
-            <input type="number" id="seconds" placeholder="Seconds" min="0" max="59">
-            <button id="setBtn">Set Time</button>
+    <div class="welcome-container">
+        <h1>Time Tools</h1>
+        <p class="subtitle">Choose your tool</p>
+        <button id="enterBtn" class="enter-button">Enter</button>
+    </div>
+
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h2>Select a Tool</h2>
+            <div class="options">
+                <button class="option-btn" data-page="timer.html">
+                    <div class="option-icon">⏱️</div>
+                    <div class="option-title">Timer</div>
+                    <div class="option-desc">Countdown timer with custom settings</div>
+                </button>
+                <button class="option-btn" data-page="stopwatch.html">
+                    <div class="option-icon">⏰</div>
+                    <div class="option-title">Stopwatch</div>
+                    <div class="option-desc">Rotating clock stopwatch</div>
+                </button>
+            </div>
+            <button class="close-btn" id="closeBtn">Cancel</button>
         </div>
     </div>
-    <div class="settings-icon" id="settingsIcon">⚙️</div>
-    <div class="settings-menu" id="settingsMenu">
-        <h3>Display Format</h3>
-        <button data-format="hours" class="format-btn">Hours</button>
-        <button data-format="minutes" class="format-btn">Minutes</button>
-        <button data-format="seconds" class="format-btn">Seconds</button>
-        <button data-format="milliseconds" class="format-btn">Milliseconds</button>
-    </div>
-    <script src="script.js"></script>
+
+    <script src="welcome.js"></script>
 </body>
 </html>
